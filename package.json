@@ -1,0 +1,10 @@
+{
+  "name": "cricclubs-lpcl-dashboard",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "refresh": "node scripts/refresh.mjs",
+    "serve": "node scripts/server.mjs"
+  }
+}

@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>LPCL Team Dashboard</title>
+    <link rel="stylesheet" href="/dashboard/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">LPCL DivC analysis</p>
+        <h1>Zebras X1 dashboard</h1>
+      </div>
+      <div class="status" id="status">Loading data...</div>
+    </header>
+
+    <main>
+      <section class="summary-grid" id="summary"></section>
+
+      <nav class="tabs" aria-label="Dashboard sections">
+        <button class="tab active" data-tab="lineup">Lineup</button>
+        <button class="tab" data-tab="opponents">Opponents</button>
+        <button class="tab" data-tab="players">Players</button>
+        <button class="tab" data-tab="division">Division</button>
+      </nav>
+
+      <section class="panel active" id="lineup">
+        <div class="section-head">
+          <div>
+            <h2>Batting Order</h2>
+            <p>Two options for each position, scored from current DivC/team performance.</p>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table id="batting-table"></table>
+        </div>
+
+        <div class="section-head compact">
+          <div>
+            <h2>Bowling Roles</h2>
+            <p>Unique primary role owners inferred from wickets, economy, dots, wides, workload, and bowling style.</p>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table id="bowling-table"></table>
+        </div>
+      </section>
+
+      <section class="panel" id="opponents">
+        <div class="section-head">
+          <div>
+            <h2>Upcoming Matches</h2>
+            <p>Toss, target, and match-up guidance based on opponent scorecards.</p>
+          </div>
+        </div>
+        <div class="opponent-grid" id="opponent-grid"></div>
+      </section>
+
+      <section class="panel" id="players">
+        <div class="section-head">
+          <div>
+            <h2>Roster And Form</h2>
+            <p>Current team roster blended with scorecard-derived batting and bowling form.</p>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table id="players-table"></table>
+        </div>
+      </section>
+
+      <section class="panel" id="division">
+        <div class="section-head">
+          <div>
+            <h2>DivC Teams</h2>
+            <p>Group, record, averages, and top contributors from scraped scorecards.</p>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table id="division-table"></table>
+        </div>
+      </section>
+    </main>
+
+    <script src="/dashboard/app.js"></script>
+  </body>
+</html>
